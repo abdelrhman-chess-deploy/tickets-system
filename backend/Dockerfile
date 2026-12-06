@@ -18,4 +18,4 @@ RUN composer install --no-dev --optimize-autoloader --no-interaction --no-script
 USER www-data
 EXPOSE 8000
 
-CMD ["sh","-c","php artisan package:discover --ansi || true; php artisan migrate --force --no-interaction; php artisan serve --host=0.0.0.0 --port=${PORT:-8000}"]
+CMD ["sh","-c","php artisan package:discover --ansi || true; php artisan migrate --force --no-interaction; php artisan db:seed --class=DemoUsersSeeder --force --no-interaction || true; php artisan serve --host=0.0.0.0 --port=${PORT:-8000}"]
