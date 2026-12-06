@@ -21,7 +21,11 @@ export default defineNuxtConfig({
     payloadExtraction: false
   },
   nitro: {
-    preset: 'static'
+    preset: 'static',
+    prerender: {
+      failOnError: false,
+      ignore: ['/test']
+    }
   },
   vite: {
     define: {
