@@ -106,7 +106,7 @@ const formatDate = (dateString) => {
 
 const updateStatus = async (newStatus) => {
   try {
-    const response = await fetch(`http://localhost:8000/api/tickets/${props.ticket.id}/status`, {
+    const response = await fetch(`https://tickets-api-eb7o.onrender.com/api/tickets/${props.ticket.id}/status`, {
       method: 'PUT',
       headers: {
         'Content-Type': 'application/json',

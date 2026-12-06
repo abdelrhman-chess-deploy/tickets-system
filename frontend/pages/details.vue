@@ -79,7 +79,7 @@
                   <!-- Image Files -->
                   <img 
                     v-else-if="isImageFile(file)" 
-                    :src="`http://localhost:8000/storage/${file}`" 
+                    :src="`https://tickets-api-eb7o.onrender.com/storage/${file}`" 
                     class="attachment-preview" 
                     :alt="getFileName(file)"
                     @error="handleImageError"
@@ -95,7 +95,7 @@
                     <span class="file-size small text-truncate">{{ getFileSize(file) }}</span>
                   </div>
                   
-                  <a :href="`http://localhost:8000/storage/${file}`" download class="download-link" :title="`Download ${getFileName(file)}`">
+                  <a :href="`https://tickets-api-eb7o.onrender.com/storage/${file}`" download class="download-link" :title="`Download ${getFileName(file)}`">
                     <span class="download-emoji">⬇️</span>
                   </a>
                 </div>

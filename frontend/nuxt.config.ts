@@ -31,7 +31,7 @@ export default defineNuxtConfig({
   ssr: true,
   runtimeConfig: {
     public: {
-      apiBase: 'http://localhost:8000/api'
+      apiBase: 'https://tickets-api-eb7o.onrender.com/api'
     }
   },
   

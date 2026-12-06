@@ -203,7 +203,7 @@ export default {
 
     const changeStatus = async (ticketId, newStatus) => {
       try {
-        const response = await fetch(`http://localhost:8000/api/tickets/${ticketId}/status`, {
+        const response = await fetch(`https://tickets-api-eb7o.onrender.com/api/tickets/${ticketId}/status`, {
           method: 'PUT',
           headers: {
             'Content-Type': 'application/json',
@@ -248,7 +248,7 @@ export default {
           return
         }
 
-        const response = await fetch(`http://localhost:8000/api/tickets/${ticketId}`, {
+        const response = await fetch(`https://tickets-api-eb7o.onrender.com/api/tickets/${ticketId}`, {
           method: 'DELETE',
           headers: {
             'Authorization': `Bearer ${token}`,

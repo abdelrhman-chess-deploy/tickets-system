@@ -110,7 +110,7 @@ onMounted(async () => {
 
   // ✅ تحميل المشاريع
   try {
-    const res = await fetch('http://localhost:8000/api/projects', {
+    const res = await fetch('https://tickets-api-eb7o.onrender.com/api/projects', {
       headers: {
         'Authorization': `Bearer ${token}`
       }
@@ -126,7 +126,7 @@ onMounted(async () => {
 
   // ✅ تحميل بيانات المستخدم
   try {
-    const userRes = await fetch('http://localhost:8000/api/user', {
+    const userRes = await fetch('https://tickets-api-eb7o.onrender.com/api/user', {
       headers: { 'Authorization': `Bearer ${token}` }
     })
     const userData = await userRes.json()
@@ -158,7 +158,7 @@ const submitForm = async () => {
   const token = localStorage.getItem('token')
 
   try {
-    const res = await fetch('http://localhost:8000/api/tickets', {
+    const res = await fetch('https://tickets-api-eb7o.onrender.com/api/tickets', {
       method: 'POST',
       headers: {
         'Authorization': `Bearer ${token}`

@@ -33,7 +33,7 @@ const tickets = ref([])
 const userType = ref('client') // default value
 const fetchTickets = async () => {
   try {
-    const response = await fetch('http://localhost:8000/api/tickets', {
+    const response = await fetch('https://tickets-api-eb7o.onrender.com/api/tickets', {
       headers: {
         'Content-Type': 'application/json',
         Accept: 'application/json',

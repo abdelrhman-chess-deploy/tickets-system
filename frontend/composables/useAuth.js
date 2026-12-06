@@ -11,7 +11,7 @@ export const useAuth = () => {
   const isClient = computed(() => user.value?.role === 'client')
 
   const createApiClient = () => {
-    const baseURL = 'http://localhost:8000/api'
+    const baseURL = 'https://tickets-api-eb7o.onrender.com/api'
 
     const request = async (endpoint, options = {}) => {
       const authToken = localStorage.getItem('auth_token')
