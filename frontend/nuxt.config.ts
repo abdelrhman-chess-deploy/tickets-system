@@ -1,0 +1,48 @@
+// https://nuxt.com/docs/api/configuration/nuxt-config
+export default defineNuxtConfig({
+  css: [
+    'bootstrap/dist/css/bootstrap.min.css',
+    'bootstrap-icons/font/bootstrap-icons.css',
+    '~/assets/css/custom.css'
+  ],
+  devtools: { enabled: true },
+  
+  plugins: [
+    '~/plugins/auth.client.js',
+    '~/plugins/bootstrap.client.js'
+  ],
+  
+  imports: {
+    dirs: ['composables']
+  },
+
+  pages: true,
+  experimental: {
+    payloadExtraction: false
+  },
+  nitro: {
+    preset: 'node'
+  },
+  vite: {
+    define: {
+      global: 'globalThis'
+    }
+  },
+  ssr: true,
+  runtimeConfig: {
+    public: {
+      apiBase: 'http://localhost:8000/api'
+    }
+  },
+  
+  app: {
+    head: {
+      title: 'نظام إدارة التذاكر',
+      meta: [
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { name: 'description', content: 'نظام إدارة التذاكر والمشاريع' }
+      ]
+    }
+  }
+})
