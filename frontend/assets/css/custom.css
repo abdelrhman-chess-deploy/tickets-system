@@ -145,3 +145,80 @@
 .dropdown-item:hover {
   background-color: #f8f9fa;
 }
+
+/* ---- App-wide polish ---- */
+:root {
+  --primary-gradient: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+  --primary-hover: linear-gradient(135deg, #4338ca 0%, #4f46e5 100%);
+  --border-radius: 0.9rem;
+  --box-shadow: 0 10px 30px -18px rgba(15, 23, 42, 0.35);
+}
+
+body {
+  font-family: "Poppins", "Segoe UI", "Tahoma", system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.card {
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  box-shadow: var(--box-shadow);
+}
+
+.btn {
+  border-radius: 0.75rem;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: var(--primary-gradient);
+  border: none;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: var(--primary-hover);
+}
+
+.form-control,
+.form-select {
+  border-radius: 0.75rem;
+  border-color: #cbd5e1;
+  padding: 0.65rem 0.9rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.15);
+}
+
+.table > :not(caption) > * > * {
+  padding: 0.85rem 1rem;
+  border-color: #eef2f7;
+}
+
+.table thead th {
+  background: #f8fafc;
+  color: #475569;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.badge {
+  border-radius: 999px;
+  padding: 0.35em 0.7em;
+  font-weight: 600;
+}
+
+.navbar,
+.navbar-brand {
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+}

@@ -3,6 +3,7 @@ export default defineNuxtConfig({
   css: [
     'bootstrap/dist/css/bootstrap.min.css',
     'bootstrap-icons/font/bootstrap-icons.css',
+    '~/assets/css/main.css',
     '~/assets/css/custom.css'
   ],
   devtools: { enabled: true },
@@ -41,6 +42,7 @@ export default defineNuxtConfig({
   
   app: {
     head: {
+      htmlAttrs: { lang: 'ar', dir: 'rtl' },
       title: 'نظام إدارة التذاكر',
       meta: [
         { charset: 'utf-8' },
