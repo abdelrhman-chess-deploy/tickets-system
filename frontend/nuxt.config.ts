@@ -21,7 +21,7 @@ export default defineNuxtConfig({
     payloadExtraction: false
   },
   nitro: {
-    preset: 'node'
+    preset: 'static'
   },
   vite: {
     define: {
