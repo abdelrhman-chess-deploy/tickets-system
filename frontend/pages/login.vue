@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen bg-slate-50 text-slate-900">
+  <div class="min-h-screen overflow-x-hidden bg-slate-50 text-slate-900">
     <div class="mx-auto grid min-h-screen max-w-6xl items-center gap-10 px-4 py-10 lg:grid-cols-2 lg:gap-16">
       <div class="hidden lg:block">
         <NuxtLink to="/" class="inline-flex items-center gap-2">
