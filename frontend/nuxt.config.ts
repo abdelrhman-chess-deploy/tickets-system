@@ -17,6 +17,13 @@ export default defineNuxtConfig({
     dirs: ['composables']
   },
 
+  postcss: {
+    plugins: {
+      '@tailwindcss/postcss': {},
+      autoprefixer: {}
+    }
+  },
+
   pages: true,
   experimental: {
     payloadExtraction: false
